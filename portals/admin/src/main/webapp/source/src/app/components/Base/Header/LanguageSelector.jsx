@@ -53,15 +53,24 @@ const StyledFormControl = styled(FormControl)((
     },
 
     [`& .${classes.listTextSmall}`]: {
-        color: '#ffffff',
+        color: '#000000',
+        '& .MuiSelect-icon': {
+            color: '#000000',
+        },
+        '& .MuiSelect-select': {
+            color: '#000000',
+        },
     },
 
     [`& .${classes.langText}`]: {
+        color: '#000000',
         paddingInlineStart: theme.spacing(1),
     },
 
     '& .MuiMenuItem-root': {
+        color: '#000000',
         [`& .${classes.langText}`]: {
+            color: '#000000',
             paddingInlineStart: theme.spacing(1),
         },
     },
@@ -121,6 +130,7 @@ export default function LanguageSelector() {
                         sx: {
                             [`& .${classes.langText}`]: {
                                 paddingInlineStart: 1,
+                                color: '#000000',
                             },
                         },
                     }}
