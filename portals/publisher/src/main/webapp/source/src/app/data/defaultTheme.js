@@ -320,8 +320,8 @@ export default {
             },
         },
         title: {
-            prefix: '[Publisher]',
-            suffix: ' WSO2 APIM',
+            prefix: 'Publisher Portal',
+            suffix: '',
         },
         apis: {
             topMenu: {

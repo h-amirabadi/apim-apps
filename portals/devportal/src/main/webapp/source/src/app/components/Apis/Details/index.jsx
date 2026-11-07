@@ -551,7 +551,7 @@ class DetailsLegacy extends React.Component {
                     showCredentials, showComments, showTryout, showDocuments, showSdks, showAsyncSpecification,
                 },
                 title: {
-                    prefix, sufix,
+                    prefix,
                 },
             },
         } = theme;
@@ -568,11 +568,15 @@ class DetailsLegacy extends React.Component {
         const isSubValidationDisabled = api && api.tiers && api.tiers.length === 1
             && api.tiers[0].tierName.includes(CONSTANTS.DEFAULT_SUBSCRIPTIONLESS_PLAN);
 
+        const isRtl = (intl && intl.locale === 'fa') || (theme && theme.direction === 'rtl')
+            || (typeof localStorage !== 'undefined' && localStorage.getItem('language') === 'fa');
+        const portalTitle = isRtl ? 'پنل توسعه دهندگان' : prefix;
+
         return api ? (
             <Root>
                 <ApiContext.Provider value={this.state}>
                     <Helmet>
-                        <title>{`${prefix} ${api.name}${sufix}`}</title>
+                        <title>{`${portalTitle} - ${api.name}`}</title>
                     </Helmet>
                     <style>{globalStyle}</style>
                     {!isWidget && (

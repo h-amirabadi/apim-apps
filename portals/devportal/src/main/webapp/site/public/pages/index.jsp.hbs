@@ -37,7 +37,7 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title>[DevPortal] WSO2 APIM</title>
+        <title>Developer Portal</title>
 
         <link rel="shortcut icon" href="<%= context%>/site/public/images/favicon.png">
         <link rel="icon" type="image/png" href="<%= context%>/site/public/images/_favicon.png">
@@ -52,6 +52,9 @@
                 if (lang === 'fa') {
                     document.documentElement.setAttribute('dir', 'rtl');
                     document.documentElement.setAttribute('lang', 'fa');
+                    document.title = 'پنل توسعه دهندگان';
+                } else {
+                    document.title = 'Developer Portal';
                 }
             })();
         </script>

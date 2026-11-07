@@ -156,6 +156,12 @@ class DevPortal extends React.Component {
      * @returns {JSX} link dom tag.
      */
     getTitle(theme) {
+        const { language } = this.state;
+        const isRtl = language === 'fa' || (theme && theme.direction === 'rtl')
+            || (typeof localStorage !== 'undefined' && localStorage.getItem('language') === 'fa');
+        if (isRtl) {
+            return 'پنل توسعه دهندگان';
+        }
         const {
             custom: {
                 title: {

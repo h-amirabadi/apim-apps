@@ -89,10 +89,15 @@ const Base = ({ children, user }) => {
         if (userThemes.custom && userThemes.custom.title) {
             prefix = userThemes.custom.title.prefix;
             suffix = userThemes.custom.title.suffix;
-        } else {
-            prefix = defaultTheme.custom.title.prefix;
-            suffix = defaultTheme.custom.title.suffix;
+            return (prefix + suffix);
         }
+        const isRtl = theme.direction === 'rtl'
+            || (typeof localStorage !== 'undefined' && localStorage.getItem('language') === 'fa');
+        if (isRtl) {
+            return 'پنل ناشر';
+        }
+        prefix = defaultTheme.custom.title.prefix;
+        suffix = defaultTheme.custom.title.suffix;
         return (prefix + suffix);
     }
 

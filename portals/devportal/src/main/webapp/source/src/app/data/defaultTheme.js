@@ -346,8 +346,8 @@ const DefaultConfigurations = {
             height: 50,
         },
         title: {
-            prefix: '[Devportal]',
-            sufix: ' WSO2 APIM',
+            prefix: 'Developer Portal',
+            sufix: '',
         },
         languageSwitch: {
             active: true,

@@ -37,7 +37,7 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=1024, initial-scale=1" />
         <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title>[Admin] WSO2 APIM</title>
+        <title>Admin Portal</title>
 
         <link href="<%= context%>/site/public/css/main.css" type="text/css" rel="stylesheet" />
         <link href="<%= context%>/site/public/css/draftjs.css" type="text/css" rel="stylesheet" />
@@ -53,6 +53,9 @@
                 if (lang === 'fa') {
                     document.documentElement.setAttribute('dir', 'rtl');
                     document.documentElement.setAttribute('lang', 'fa');
+                    document.title = 'پنل مدیریت';
+                } else {
+                    document.title = 'Admin Portal';
                 }
             })();
         </script>

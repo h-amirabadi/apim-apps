@@ -109,6 +109,7 @@ class Admin extends React.Component {
     componentDidMount() {
         const locale = languageWithoutRegionCode || language;
         document.body.setAttribute('dir', languageDirection);
+        document.title = locale === 'fa' ? 'پنل مدیریت' : 'Admin Portal';
         this.loadLocale(locale);
         const user = AuthManager.getUser();
         if (user) {

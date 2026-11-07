@@ -37,7 +37,7 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title></title>
+        <title>Publisher Portal</title>
 
         <link rel="shortcut icon" href="<%= context%>/site/public/images/favicon.png">
         <link href="<%= context%>/site/public/css/main.css" type="text/css" rel="stylesheet" />
@@ -53,6 +53,9 @@
                 if (lang === 'fa') {
                     document.documentElement.setAttribute('dir', 'rtl');
                     document.documentElement.setAttribute('lang', 'fa');
+                    document.title = 'پنل ناشر';
+                } else {
+                    document.title = 'Publisher Portal';
                 }
             })();
         </script>
