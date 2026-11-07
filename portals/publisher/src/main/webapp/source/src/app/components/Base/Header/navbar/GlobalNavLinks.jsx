@@ -16,14 +16,14 @@
  * under the License.
  */
 import React, { useState, useEffect } from 'react';
-import { styled, useTheme } from '@mui/material/styles';
+import { styled /* , useTheme */ } from '@mui/material/styles';
 import Box from '@mui/material/Box';
 import List from '@mui/material/List';
-import LaunchIcon from '@mui/icons-material/Launch';
+// import LaunchIcon from '@mui/icons-material/Launch';
 import { FormattedMessage, useIntl } from 'react-intl';
 import { isRestricted } from 'AppData/AuthManager';
 import { usePublisherSettings } from 'AppComponents/Shared/AppContext';
-import Divider from '@mui/material/Divider';
+// import Divider from '@mui/material/Divider';
 
 import GlobalNavLink from './GlobalNavLink';
 
@@ -60,7 +60,7 @@ const StyledBox = styled(Box)((
 function GlobalNavLinks(props) {
 
     const { selected } = props;
-    const theme = useTheme();
+    // const theme = useTheme();
     const intl = useIntl();
     const { data: settings } = usePublisherSettings();
     const isMCPSupportEnabled = settings && settings.isMCPSupportEnabled;
@@ -81,8 +81,8 @@ function GlobalNavLinks(props) {
         getGatewayType();
     }, [settings]);
 
-    const analyticsMenuEnabled = theme.custom.leftMenuAnalytics.enable;
-    const analyticsMenuLink = theme.custom.leftMenuAnalytics.link;
+    // const analyticsMenuEnabled = theme.custom.leftMenuAnalytics.enable;
+    // const analyticsMenuLink = theme.custom.leftMenuAnalytics.link;
 
     return (
         <StyledBox mt={10}>
@@ -230,7 +230,7 @@ function GlobalNavLinks(props) {
                             />
                         </GlobalNavLink>
                     </div>)}
-                {analyticsMenuEnabled && (
+                {/* {analyticsMenuEnabled && (
                     <>
                         <Divider />
                         <a href={analyticsMenuLink} target='_blank' rel='noopener noreferrer'>
@@ -254,7 +254,7 @@ function GlobalNavLinks(props) {
                             </GlobalNavLink>
                         </a>
                     </>
-                )}
+                )} */}
             </List>
         </StyledBox>
     );
